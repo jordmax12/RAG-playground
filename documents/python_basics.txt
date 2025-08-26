@@ -1,0 +1,41 @@
+Python Programming Basics
+
+Python is a high-level, interpreted programming language known for its simplicity and readability.
+
+BASIC SYNTAX:
+- Variables: No need to declare type. Example: name = "Jordan"
+- Comments: Use # for single line, """ """ for multi-line
+- Indentation: Python uses indentation to define code blocks (4 spaces recommended)
+
+DATA TYPES:
+- Numbers: int (integers), float (decimals)
+- Strings: Text data enclosed in quotes
+- Lists: Ordered collection [1, 2, 3]
+- Dictionaries: Key-value pairs {"name": "Jordan", "age": 25}
+- Booleans: True or False
+
+CONTROL STRUCTURES:
+- If statements: if condition: action
+- Loops: for item in list: or while condition:
+- Functions: def function_name(): return result
+
+POPULAR LIBRARIES:
+- NumPy: Numerical computing
+- Pandas: Data analysis
+- Matplotlib: Data visualization
+- Requests: HTTP requests
+- Flask/Django: Web development
+
+BEST PRACTICES:
+- Use meaningful variable names
+- Write comments to explain complex logic
+- Follow PEP 8 style guidelines
+- Use virtual environments for projects
+- Write tests for your code
+
+GETTING STARTED:
+1. Install Python from python.org
+2. Use an IDE like VS Code or PyCharm
+3. Start with simple scripts
+4. Practice with coding exercises
+5. Build projects to apply your knowledge
